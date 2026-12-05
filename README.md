@@ -1,10 +1,11 @@
 <img src="icons/icon128.png" alt="extension icon" title="extension icon">
 
+> [!NOTE]
+> This extension has not been updated for [Manifest V3](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3) and is therefore delisted.
+
 <h1> Selected Text Readability</h1>
 
 Chrome extension for estimating the readability of selected text.
-
-The extension is publicly available via the <a href="https://chrome.google.com/webstore/detail/selected-text-readability/gmmgeofdbimelpnapecnbdckopibaecl" target="_blank" title="Selected Text Readability Chrome Web Store listing">Chrome Web Store</a>.
 
 You can view a demo of the extension in action over on YouTube: <a href="https://www.youtube.com/watch?v=_AP_qb5wuMA" target="_blank" title="app demo on YouTube">youtube.com/watch?v=_AP_qb5wuMA</a>.
 
